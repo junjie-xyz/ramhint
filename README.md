@@ -24,6 +24,14 @@ Requires **macOS 14 or later** on Apple silicon or Intel. The same universal dis
 
 Updates are manual. Quit RamHint before replacing an old copy. You do not need an account or a license key to use the free features.
 
+## Optional Pro upgrade
+
+Set a separate limit for each app and receive alerts when memory use rises quickly. [Compare Free and Pro](https://junjie.xyz/apps/ramhint/#pricing). A single US$14.99 payment, plus any applicable tax, covers up to 3 Macs and all 1.x updates.
+
+Creem sends a key with your receipt. Enter it in **Settings → Pro** in the free app. [Find your key or move to another Mac](https://junjie.xyz/apps/ramhint/support.html#license) before you buy again.
+
+You can [request a full refund](https://junjie.xyz/apps/ramhint/refund.html) within 14 days of purchase. A full refund ends that license. Your free features stay available.
+
 ## Privacy and support
 
 Memory readings and the last 50 alerts stay on your Mac. You can turn history off or clear it. Login at startup is optional. RamHint uses its own alert window and does not need administrator, Accessibility or Screen Recording access.
